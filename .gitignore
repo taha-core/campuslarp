@@ -1,0 +1,16 @@
+target/
+/.mysql-local/
+/CampuslyDB-*.sql
+/runtime/
+.idea/
+.vscode/
+*.class
+*.log
+.env*
+*.bak
+*.mdf
+*.ldf
+*.zip
+application-local.properties
+node_modules/
+test-results/
